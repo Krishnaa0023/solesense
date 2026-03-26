@@ -17,7 +17,7 @@ export default function Home() {
       <Navbar />
       <main>
         <Hero />
-        <ProductRevealSection frameCount={120} framePath="/frames/" frameExtension="png" />
+        <ProductRevealSection frameCount={120} framePath="/frames/" frameExtension="jpg" />
         <Metrics />
         <Features />
         <Personas />

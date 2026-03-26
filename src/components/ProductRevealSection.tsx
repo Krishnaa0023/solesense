@@ -285,11 +285,11 @@ export default function ProductRevealSection({
                   transform: `translateY(${(1 - opacity) * 30}px)`,
                 }}
               >
-                <h2 className="font-[family-name:var(--font-display)] text-4xl md:text-6xl lg:text-7xl text-text drop-shadow-[0_4px_20px_rgba(245,240,235,0.8)]">
+                <h2 className="font-[family-name:var(--font-display)] text-4xl md:text-6xl lg:text-7xl text-black font-bold drop-shadow-[0_2px_10px_rgba(255,255,255,0.9)]">
                   {caption.text}
                 </h2>
                 {caption.subtitle && (
-                  <p className="text-text-secondary text-base md:text-lg mt-4 max-w-xl mx-auto">
+                  <p className="text-black/80 font-medium text-base md:text-lg mt-4 max-w-xl mx-auto drop-shadow-[0_1px_6px_rgba(255,255,255,0.8)]">
                     {caption.subtitle}
                   </p>
                 )}
