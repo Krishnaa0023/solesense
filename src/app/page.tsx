@@ -5,6 +5,7 @@ import Metrics from "@/components/Metrics";
 import Features from "@/components/Features";
 import Personas from "@/components/Personas";
 import AIIntelligence from "@/components/AIIntelligence";
+import AppPreview from "@/components/AppPreview";
 import HowItWorks from "@/components/HowItWorks";
 import UseCases from "@/components/UseCases";
 import Pricing from "@/components/Pricing";
@@ -22,6 +23,7 @@ export default function Home() {
         <Features />
         <Personas />
         <AIIntelligence />
+        <AppPreview />
         <HowItWorks />
         <UseCases />
         <Pricing />
